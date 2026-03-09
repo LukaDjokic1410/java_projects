@@ -1,0 +1,13 @@
+# NetBeans i privremeni folderi
+build/
+dist/
+nbproject/private/
+
+# Kompajlirani Java fajlovi
+*.class
+
+# Biblioteke (opciono, ali bolje ih je ne držati ovde)
+*.jar
+
+# Privremeni Word fajlovi
+~$*.docx
